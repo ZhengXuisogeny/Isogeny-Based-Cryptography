@@ -65,13 +65,13 @@
                         </a> 
                     </p>
                 </li>
-                <li class="mb-2 transition-lang" data-lang="csidh5">
-                    <strong class="text-xl text-accent">Attack on the DDH Problem in CSIDH (2020)</strong>
-                    <p>Wouter Castryck, Jana Sotakova, and Frederik Vercauteren attacked the DDH problem in CSIDH using quadratic characters (genus theory).</p>
+                <li class="mb-2 transition-lang" data-lang="equivalence-csidh-item">
+                    <strong class="text-xl text-accent">Attacking CSIDH with Known Full Endomorphism Rings (2020, EUROCRYPT)</strong>
+                    <p>Wouter Castryck, Lorenz Panny and Frederik Vercauteren used twists to show that CSIDH can be broken in polynomial time with knowledge of the endomorphism ring of a supersingular elliptic curve over algebraic closure, reducing CSIDH to the endomorphism computation problem.</p>
                     <p class="mt-2">
-                        <a href="BreakingDDH.pdf" class="text-primary hover:underline inline-flex items-center">
+                        <a href="Rational.pdf" class="text-primary hover:underline inline-flex items-center">
                             <i class="fa fa-file-pdf-o mr-2"></i>
-                            Breaking the Decisional Diﬃe-Hellman Problem for Class Group Actions Using Genus Theory 
+                            Rational Isogenies from Irrational Endomorphisms
                         </a> 
                     </p>
                 </li>
@@ -91,6 +91,16 @@
                         <a href="sepairing.pdf" class="text-primary hover:underline inline-flex items-center">
                             <i class="fa fa-file-pdf-o mr-2"></i>
                            Extending Class Group Action Attacks via Sesquilinear Pairings
+                        </a> 
+                    </p>
+                </li>
+                <li class="mb-2 transition-lang" data-lang="csidh5">
+                    <strong class="text-xl text-accent">Attack on the DDH Problem in CSIDH (2020)</strong>
+                    <p>Wouter Castryck, Jana Sotakova, and Frederik Vercauteren attacked the DDH problem in CSIDH using quadratic characters (genus theory).</p>
+                    <p class="mt-2">
+                        <a href="BreakingDDH.pdf" class="text-primary hover:underline inline-flex items-center">
+                            <i class="fa fa-file-pdf-o mr-2"></i>
+                            Breaking the Decisional Diﬃe-Hellman Problem for Class Group Actions Using Genus Theory 
                         </a> 
                     </p>
                 </li>
@@ -142,7 +152,7 @@
         <section class="mb-12 bg-white rounded-xl shadow-lg p-8 card-hover">
             <h2 class="text-3xl font-bold text-primary mb-6 transition-lang" data-lang="osidh-title">OSIDH</h2>
             <ol class="list-decimal list-inside text-gray-700 leading-relaxed space-y-6">
-                <li class="mb-2 transition-lang" data-lang="csidh8" value="1">
+                <li class="mb-2 transition-lang" data-lang="csidh8">
                     <strong class="text-xl text-accent">OSIDH (2020)</strong>
                     <p>Leonardo Colò and David Kohel introduced OSIDH. In OSIDH, an embedding of an imaginary quadratic order into the geometric endomorphism ring of a supersingular elliptic curve gives the curve an orientation.</p>
                     <p class="mt-2">
@@ -152,7 +162,17 @@
                         </a> 
                     </p>
                 </li>
-                <li class="mb-2 transition-lang" data-lang="osidh-ddh" value="2">
+                <li class="mb-2 transition-lang" data-lang="equivalence-osidh-item">
+                    <strong class="text-xl text-accent">Reduction of Hard Problems in OSIDH (2022, EUROCRYPT)</strong>
+                    <p> Benjamin Wesolowski proposed the reduction of hard problems in OSIDH.</p>
+                    <p class="mt-2">
+                        <a href="osidhproblem.pdf" class="text-primary hover:underline inline-flex items-center">
+                            <i class="fa fa-file-pdf-o mr-2"></i>
+                          Orientations and the Supersingular Endomorphism Ring Problem
+                        </a> 
+                    </p>
+                </li>
+                <li class="mb-2 transition-lang" data-lang="osidh-ddh">
                     <strong class="text-xl text-accent">Attack on the DDH Problem in OSIDH (2022)</strong>
                     <p>Wouter Castryck, Marc Houben, Frederik Vercauteren, and Benjamin Wesolowski attacked the DDH problem in OSIDH.</p>
                     <p class="mt-2">
@@ -227,9 +247,29 @@
                 'intro-content': 'CSIDH的显著优点是传输尺寸较小，适用于资源受限的场景。',
                 
                 'csidh-title': 'CSIDH 及其变种',
+                'equivalence-csidh-item': `
+                    <strong class="text-xl text-accent">在已知全自同态环的情形下攻击CSIDH（2020 年，欧密）</strong>
+                    <p>Wouter Castryck、Lorenz Panny 和 Frederik Vercauteren 通过Twist给出了已知超奇异椭圆曲线在代数闭包上的自同态环下可多项式时间攻破CSIDH, 即也将CSIDH规约到计算自同态的问题上.</p>
+                    <p class="mt-2">
+                        <a href="Rational.pdf" class="text-primary hover:underline inline-flex items-center">
+                            <i class="fa fa-file-pdf-o mr-2"></i>
+                            Rational Isogenies from Irrational Endomorphisms
+                        </a> 
+                    </p>
+                `,
                 'signatures-title': '基于 CSIDH 的签名',
                 'encryption-title': '基于 CSIDH 的加密',
                 'osidh-title': 'OSIDH',
+                'equivalence-osidh-item': `
+                    <strong class="text-xl text-accent">OSIDH中困难问题的规约（2022 年，欧密）</strong>
+                    <p> Benjamin Wesolowski 给出了OSIDH中困难问题的规约.</p>
+                    <p class="mt-2">
+                        <a href="osidhproblem.pdf" class="text-primary hover:underline inline-flex items-center">
+                            <i class="fa fa-file-pdf-o mr-2"></i>
+                          Orientations and the Supersingular Endomorphism Ring Problem
+                        </a> 
+                    </p>
+                `,
                 'actions-title': '计算类群作用',
 
   'csidh1': `
@@ -389,9 +429,29 @@
 
 
                 'csidh-title': 'CSIDH and Its Variants',
+                'equivalence-csidh-item': `
+                    <strong class="text-xl text-accent">Attacking CSIDH with Known Full Endomorphism Rings (2020, EUROCRYPT)</strong>
+                    <p>Wouter Castryck, Lorenz Panny and Frederik Vercauteren used twists to show that CSIDH can be broken in polynomial time with knowledge of the endomorphism ring of a supersingular elliptic curve over algebraic closure, reducing CSIDH to the endomorphism computation problem.</p>
+                    <p class="mt-2">
+                        <a href="Rational.pdf" class="text-primary hover:underline inline-flex items-center">
+                            <i class="fa fa-file-pdf-o mr-2"></i>
+                            Rational Isogenies from Irrational Endomorphisms
+                        </a> 
+                    </p>
+                `,
                 'signatures-title': 'CSIDH-Based Signatures',
                 'encryption-title': 'CSIDH-Based Encryption',
                 'osidh-title': 'OSIDH',
+                'equivalence-osidh-item': `
+                    <strong class="text-xl text-accent">Reduction of Hard Problems in OSIDH (2022, EUROCRYPT)</strong>
+                    <p> Benjamin Wesolowski proposed the reduction of hard problems in OSIDH.</p>
+                    <p class="mt-2">
+                        <a href="osidhproblem.pdf" class="text-primary hover:underline inline-flex items-center">
+                            <i class="fa fa-file-pdf-o mr-2"></i>
+                          Orientations and the Supersingular Endomorphism Ring Problem
+                        </a> 
+                    </p>
+                `,
                 'actions-title': 'Computing Class Group Actions',
   'csidh1': `
     <strong class="text-xl text-accent">Origin (2018, ASIACRYPT)</strong>
