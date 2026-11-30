@@ -9,7 +9,7 @@
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <title>Introduction to Isogeny Hard Problems</title>
 
-    <link rel="stylesheet" href="css/academic.css?v=watermark-3d8e6c5">
+    <link rel="stylesheet" href="css/academic.css?v=topics-20261130">
 </head>
 
 <body class="bg-light font-sans text-dark">
@@ -28,6 +28,7 @@
     </nav>
 </header>
     <main class="topic-body">
+        <h2 class="intro-heading" data-lang="intro-title">Isogeny Hard Problems</h2>
         <!-- 概述部分 -->
         <section class="mb-12 bg-white rounded-xl shadow-lg p-8 card-hover">
             <p class="text-gray-700 leading-relaxed text-balance transition-lang" data-lang="intro-content">
@@ -80,26 +81,26 @@
             <ol class="list-decimal list-inside text-gray-700 leading-relaxed space-y-6">
                 <li class="mb-2 transition-lang" data-lang="endomorphism-attack1-item">
                     <strong class="text-xl text-accent">Classical Algorithm (ANTS 2020)</strong>
-                    <p>Kirsten Eisenträger, Sean Hallgren, Chris Leonardi, Travis Morrison and Jennifer Park use two endomorphisms to construct an order inside End(<i>E</i>), then determine the full endomorphism ring. Under the heuristics in their analysis, the running time is O(<i>p</i><sup>1/2</sup>(log <i>p</i>)<sup>2</sup>), where <i>p</i> is the characteristic.</p>
+                    <p>Kirsten Eisenträger, Sean Hallgren, Chris Leonardi, Travis Morrison and Jennifer Park use two endomorphisms to construct an order inside \(\operatorname{End}(E)\), then determine the full endomorphism ring. Under the heuristics in their analysis, the running time is \(O\!\left(p^{1/2}(\log p)^2\right)\), where \(p\) is the characteristic.</p>
                     <p class="mt-2"><a href="Computingendomorphismrings.pdf">Computing Endomorphism Rings of Supersingular Elliptic Curves and Connections to Path-Finding in Isogeny Graphs</a></p>
                 </li>
                 <li class="mb-2 transition-lang" data-lang="endomorphism-frobenius">
                     <strong class="text-xl text-accent">The Least Degree of an Isogeny to the Frobenius Conjugate (2026, Preprint)</strong>
-                    <p>For a supersingular elliptic curve <i>E</i> in characteristic <i>p</i>, let δ<sub><i>E</i></sub> be the least degree of an isogeny from <i>E</i> to its Frobenius conjugate <i>E</i><sup>(<i>p</i>)</sup>. Yves Aubry, Roger Oyono and Christelle Vincent prove that δ<sub><i>E</i></sub> ≤ (<i>p</i>/2)<sup>1/3</sup> and that the exponent 1/3 is asymptotically optimal.</p>
+                    <p>For a supersingular elliptic curve \(E\) in characteristic \(p\), let \(\delta_E\) be the least degree of an isogeny from \(E\) to its Frobenius conjugate \(E^{(p)}\). Yves Aubry, Roger Oyono and Christelle Vincent prove that \(\delta_E \leq (p/2)^{1/3}\) and that the exponent \(1/3\) is asymptotically optimal.</p>
                     <p class="mt-2"><a href="aubry-oyono-vincent-2026.pdf">Minimal degree of an isogeny between a supersingular elliptic curve and its conjugate</a></p>
                     <strong class="text-xl text-accent">A Classical Bound under a Smoothness Heuristic (2026, Preprint)</strong>
-                    <p>Benjamin Wesolowski relates the cost of the supersingular isogeny and endomorphism ring problems to the factorization of degrees of isogenies to Frobenius conjugates. Under a heuristic on how often these degrees have only small prime factors, his algorithm uses <i>p</i><sup>1/3 + <i>o</i>(1)</sup> time and memory.</p>
-                    <p class="mt-2"><a href="wesolowski-2026.pdf">The supersingular isogeny problem in time and memory <i>p</i><sup>1/3 + <i>o</i>(1)</sup></a></p>
+                    <p>Benjamin Wesolowski relates the cost of the supersingular isogeny and endomorphism ring problems to the factorization of degrees of isogenies to Frobenius conjugates. Under a heuristic on how often these degrees have only small prime factors, his algorithm uses \(p^{1/3+o(1)}\) time and memory.</p>
+                    <p class="mt-2"><a href="wesolowski-2026.pdf">The supersingular isogeny problem in time and memory \(p^{1/3+o(1)}\)</a></p>
                     <strong class="text-xl text-accent">Smoothness of the Minimum Degree (2026, Preprint)</strong>
-                    <p>Yi Ouyang, Wei Wei and Zheng Xu proved Wesolowski’s smoothness conjecture, yielding an unconditional classical <i>p</i><sup>1/3 + <i>o</i>(1)</sup> attack on the supersingular endomorphism ring problem. The smoothness distribution of the least isogeny degree between a supersingular elliptic curve and its Frobenius conjugate agrees with that of a random integer of comparable size up to factors polynomial in log <i>p</i>.</p>
+                    <p>Yi Ouyang, Wei Wei and Zheng Xu proved Wesolowski’s smoothness conjecture, yielding an unconditional classical \(p^{1/3+o(1)}\) attack on the supersingular endomorphism ring problem. The smoothness distribution of the least isogeny degree between a supersingular elliptic curve and its Frobenius conjugate agrees with that of a random integer of comparable size up to factors polynomial in \(\log p\).</p>
                     <p class="mt-2"><a href="ouyang-wei-xu-2026.pdf">Smoothness of Shortest Isogenies to Frobenius Conjugates</a></p>
                     <strong class="text-xl text-accent">Delgado’s Unconditional Classical Algorithm (2026, Preprint)</strong>
-                    <p>José Luis Delgado gives an independent Las Vegas algorithm. By choosing smooth isogeny degrees in advance, he obtains an unconditional <i>p</i><sup>1/3 + <i>o</i>(1)</sup> bound on expected time and memory for the supersingular endomorphism ring and isogeny problems.</p>
-                    <p class="mt-2"><a href="delgado-2026.pdf">The Supersingular Isogeny Problem in Time and Memory <i>p</i><sup>1/3 + <i>o</i>(1)</sup>, Unconditionally</a></p>
+                    <p>José Luis Delgado gives an independent Las Vegas algorithm. By choosing smooth isogeny degrees in advance, he obtains an unconditional \(p^{1/3+o(1)}\) bound on expected time and memory for the supersingular endomorphism ring and isogeny problems.</p>
+                    <p class="mt-2"><a href="delgado-2026.pdf">The Supersingular Isogeny Problem in Time and Memory \(p^{1/3+o(1)}\), Unconditionally</a></p>
                 </li>
                 <li class="mb-2 transition-lang" data-lang="endomorphism-quantum-item">
                     <strong class="text-xl text-accent">Quantum Attack</strong>
-                    <p>The 2025 SQIsign specification gives Õ(<i>p</i><sup>1/4</sup>) as a quantum time bound for the generic problem, using the connection between computing supersingular isogenies and computing endomorphism rings. This estimate uses a quantum model of computation, whereas the preceding bounds concern classical algorithms.</p>
+                    <p>The 2025 SQIsign specification gives \(\tilde{O}(p^{1/4})\) as a quantum time bound for the generic problem, using the connection between computing supersingular isogenies and computing endomorphism rings. This estimate uses a quantum model of computation, whereas the preceding bounds concern classical algorithms.</p>
                 </li>
             </ol> 
         </section>
@@ -221,11 +222,11 @@
                 </li> 
                <li class="mb-2 transition-lang" data-lang="kgraph-structure-item">
                     <strong class="text-xl text-accent">Structure of Supersingular Elliptic Curves in Isogeny Graphs（2025, ePrint）</strong>
-                    <p>Boscardin and Sebastian A. Spindler have shown that when p is much larger than \\(\\ell\\), in the \\(\\ell\\)-isogeny graph, there will be no triple edges for the cases \\(j\\ne 0, 1728\\), and there will be at most one case where double edges occur.</p>
+                    <p>Boscardin and Sebastian A. Spindler have shown that when \(p\) is much larger than \(\ell\), in the \(\ell\)-isogeny graph, there will be no triple edges for the cases \(j\ne 0, 1728\), and there will be at most one case where double edges occur.</p>
                     <p class="mt-2">
                         <a href="kgraph.pdf" class="text-primary hover:underline inline-flex items-center">
                             <i class="fa fa-file-pdf-o mr-2"></i>
-                           Exploring Kaneko’s bound: On multi-edges, loops and the diameter of the supersingular \\(\\ell\\)-isogeny graph
+                           Exploring Kaneko’s bound: On multi-edges, loops and the diameter of the supersingular \(\ell\)-isogeny graph
                         </a> 
                       </p>
                     </li>
@@ -307,22 +308,22 @@
                 `,
                 'endomorphism-title': '计算自同态环问题',
                 'endomorphism-attack1-item': `<strong class="text-xl text-accent">经典算法（2020 年，ANTS）</strong>
-                    <p>Kirsten Eisenträger、Sean Hallgren、Chris Leonardi、Travis Morrison 和 Jennifer Park 利用两个自同态构造 End(<i>E</i>) 的一个子序，再确定完整的自同态环。在论文所用的启发式假设下，算法的时间复杂度为 O(<i>p</i><sup>1/2</sup>(log <i>p</i>)<sup>2</sup>)，其中 <i>p</i> 为基域的特征。</p>
+                    <p>Kirsten Eisenträger、Sean Hallgren、Chris Leonardi、Travis Morrison 和 Jennifer Park 利用两个自同态构造 \\(\\operatorname{End}(E)\\) 的一个子序，再确定完整的自同态环。在论文所用的启发式假设下，算法的时间复杂度为 \\(O\\!\\left(p^{1/2}(\\log p)^2\\right)\\)，其中 \\(p\\) 为基域的特征。</p>
                     <p class="mt-2"><a href="Computingendomorphismrings.pdf">Computing Endomorphism Rings of Supersingular Elliptic Curves and Connections to Path-Finding in Isogeny Graphs</a></p>`,
                 'endomorphism-frobenius': `<strong class="text-xl text-accent">到 Frobenius 共轭曲线的最小同源次数（2026 年，预印本）</strong>
-                    <p>设 <i>E</i> 是特征 <i>p</i> 下的超奇异椭圆曲线，记从 <i>E</i> 到其 Frobenius 共轭曲线 <i>E</i><sup>(<i>p</i>)</sup> 的最小同源次数为 δ<sub><i>E</i></sub>。Yves Aubry、Roger Oyono 和 Christelle Vincent 证明了 δ<sub><i>E</i></sub> ≤ (<i>p</i>/2)<sup>1/3</sup>，且指数 1/3 在渐近意义下最优。</p>
+                    <p>设 \\(E\\) 是特征 \\(p\\) 下的超奇异椭圆曲线，记从 \\(E\\) 到其 Frobenius 共轭曲线 \\(E^{(p)}\\) 的最小同源次数为 \\(\\delta_E\\)。Yves Aubry、Roger Oyono 和 Christelle Vincent 证明了 \\(\\delta_E \\leq (p/2)^{1/3}\\)，且指数 \\(1/3\\) 在渐近意义下最优。</p>
                     <p class="mt-2"><a href="aubry-oyono-vincent-2026.pdf">Minimal degree of an isogeny between a supersingular elliptic curve and its conjugate</a></p>
                     <strong class="text-xl text-accent">光滑性假设下的经典复杂度界（2026 年，预印本）</strong>
-                    <p>Benjamin Wesolowski 将超奇异同源问题和自同态环问题的计算复杂度与共轭曲线间同源次数的素因子分解联系起来。在关于这些次数具有光滑分解的概率假设下，他给出的算法在时间和空间上的复杂度均为 <i>p</i><sup>1/3 + <i>o</i>(1)</sup>。</p>
-                    <p class="mt-2"><a href="wesolowski-2026.pdf">The supersingular isogeny problem in time and memory <i>p</i><sup>1/3 + <i>o</i>(1)</sup></a></p>
+                    <p>Benjamin Wesolowski 将超奇异同源问题和自同态环问题的计算复杂度与共轭曲线间同源次数的素因子分解联系起来。在关于这些次数具有光滑分解的概率假设下，他给出的算法在时间和空间上的复杂度均为 \\(p^{1/3+o(1)}\\)。</p>
+                    <p class="mt-2"><a href="wesolowski-2026.pdf">The supersingular isogeny problem in time and memory \\(p^{1/3+o(1)}\\)</a></p>
                     <strong class="text-xl text-accent">最小同源次数的光滑性（2026 年，预印本）</strong>
-                    <p>欧阳毅、魏薇和徐铮证明了 Wesolowski 的光滑性猜想，从而得到对超奇异椭圆曲线自同态环问题的无条件经典 <i>p</i><sup>1/3 + <i>o</i>(1)</sup> 攻击。超奇异椭圆曲线与其 Frobenius 共轭曲线之间最小同源次数的光滑性分布，与同等规模的随机整数的光滑性分布仅相差 log <i>p</i> 的幂次因子。</p>
+                    <p>欧阳毅、魏薇和徐铮证明了 Wesolowski 的光滑性猜想，从而得到对超奇异椭圆曲线自同态环问题的无条件经典 \\(p^{1/3+o(1)}\\) 攻击。超奇异椭圆曲线与其 Frobenius 共轭曲线之间最小同源次数的光滑性分布，与同等规模的随机整数的光滑性分布仅相差 \\(\\log p\\) 的幂次因子。</p>
                     <p class="mt-2"><a href="ouyang-wei-xu-2026.pdf">Smoothness of Shortest Isogenies to Frobenius Conjugates</a></p>
                     <strong class="text-xl text-accent">Delgado 的无条件经典算法（2026 年，预印本）</strong>
-                    <p>José Luis Delgado 给出了另一种 Las Vegas 算法。他预先选定一族光滑的同源次数，由此为超奇异椭圆曲线的自同态环问题和同源问题给出无条件算法，其期望时间和空间复杂度均为 <i>p</i><sup>1/3 + <i>o</i>(1)</sup>。</p>
-                    <p class="mt-2"><a href="delgado-2026.pdf">The Supersingular Isogeny Problem in Time and Memory <i>p</i><sup>1/3 + <i>o</i>(1)</sup>, Unconditionally</a></p>`,
+                    <p>José Luis Delgado 给出了另一种 Las Vegas 算法。他预先选定一族光滑的同源次数，由此为超奇异椭圆曲线的自同态环问题和同源问题给出无条件算法，其期望时间和空间复杂度均为 \\(p^{1/3+o(1)}\\)。</p>
+                    <p class="mt-2"><a href="delgado-2026.pdf">The Supersingular Isogeny Problem in Time and Memory \\(p^{1/3+o(1)}\\), Unconditionally</a></p>`,
                 'endomorphism-quantum-item': `<strong class="text-xl text-accent">量子攻击</strong>
-                    <p>2025 年版 SQIsign 规范利用超奇异同源计算与自同态环计算之间的联系，给出了一般情形下 Õ(<i>p</i><sup>1/4</sup>) 的量子时间复杂度估计。该估计采用量子计算模型，前述几项时间和空间界则针对经典算法。</p>`,
+                    <p>2025 年版 SQIsign 规范利用超奇异同源计算与自同态环计算之间的联系，给出了一般情形下 \\(\\tilde{O}(p^{1/4})\\) 的量子时间复杂度估计。该估计采用量子计算模型，前述几项时间和空间界则针对经典算法。</p>`,
                 'equivalence-title': '困难问题的等价',
                 'equivalence-klpt-item': `
                     <strong class="text-xl text-accent">KLPT算法（2014 年，ANTS）</strong>
@@ -432,7 +433,7 @@
                 `,
                  'kgraph-structure-item': `
                     <strong class="text-xl text-accent">超奇异椭圆曲线在同源图中的结构（2025 年，预印本）</strong>
-                    <p>Sebastiano Boscardin 和 Sebastian A. Spindler 给出了在p比\\(\\ell\\)大很多时, \\(\\ell\\)-同源图中(\\(j\\ne\\)0和1728)不会出现三条重边且最多只有一种情况出现二重边。</p>
+                    <p>Sebastiano Boscardin 和 Sebastian A. Spindler 给出了在 \\(p\\) 比\\(\\ell\\)大很多时, \\(\\ell\\)-同源图中(\\(j\\ne\\)0和1728)不会出现三条重边且最多只有一种情况出现二重边。</p>
                     <p class="mt-2">
                         <a href="kgraph.pdf" class="text-primary hover:underline inline-flex items-center">
                             <i class="fa fa-file-pdf-o mr-2"></i>
@@ -496,22 +497,22 @@
                 `,
                 'endomorphism-title': 'Computing Endomorphism Rings Problem',
                 'endomorphism-attack1-item': `<strong class="text-xl text-accent">Classical Algorithm (ANTS 2020)</strong>
-                    <p>Kirsten Eisenträger, Sean Hallgren, Chris Leonardi, Travis Morrison and Jennifer Park use two endomorphisms to construct an order inside End(<i>E</i>), then determine the full endomorphism ring. Under the heuristics in their analysis, the running time is O(<i>p</i><sup>1/2</sup>(log <i>p</i>)<sup>2</sup>), where <i>p</i> is the characteristic.</p>
+                    <p>Kirsten Eisenträger, Sean Hallgren, Chris Leonardi, Travis Morrison and Jennifer Park use two endomorphisms to construct an order inside \\(\\operatorname{End}(E)\\), then determine the full endomorphism ring. Under the heuristics in their analysis, the running time is \\(O\\!\\left(p^{1/2}(\\log p)^2\\right)\\), where \\(p\\) is the characteristic.</p>
                     <p class="mt-2"><a href="Computingendomorphismrings.pdf">Computing Endomorphism Rings of Supersingular Elliptic Curves and Connections to Path-Finding in Isogeny Graphs</a></p>`,
                 'endomorphism-frobenius': `<strong class="text-xl text-accent">The Least Degree of an Isogeny to the Frobenius Conjugate (2026, Preprint)</strong>
-                    <p>For a supersingular elliptic curve <i>E</i> in characteristic <i>p</i>, let δ<sub><i>E</i></sub> be the least degree of an isogeny from <i>E</i> to its Frobenius conjugate <i>E</i><sup>(<i>p</i>)</sup>. Yves Aubry, Roger Oyono and Christelle Vincent prove that δ<sub><i>E</i></sub> ≤ (<i>p</i>/2)<sup>1/3</sup> and that the exponent 1/3 is asymptotically optimal.</p>
+                    <p>For a supersingular elliptic curve \\(E\\) in characteristic \\(p\\), let \\(\\delta_E\\) be the least degree of an isogeny from \\(E\\) to its Frobenius conjugate \\(E^{(p)}\\). Yves Aubry, Roger Oyono and Christelle Vincent prove that \\(\\delta_E \\leq (p/2)^{1/3}\\) and that the exponent \\(1/3\\) is asymptotically optimal.</p>
                     <p class="mt-2"><a href="aubry-oyono-vincent-2026.pdf">Minimal degree of an isogeny between a supersingular elliptic curve and its conjugate</a></p>
                     <strong class="text-xl text-accent">A Classical Bound under a Smoothness Heuristic (2026, Preprint)</strong>
-                    <p>Benjamin Wesolowski relates the cost of the supersingular isogeny and endomorphism ring problems to the factorization of degrees of isogenies to Frobenius conjugates. Under a heuristic on how often these degrees have only small prime factors, his algorithm uses <i>p</i><sup>1/3 + <i>o</i>(1)</sup> time and memory.</p>
-                    <p class="mt-2"><a href="wesolowski-2026.pdf">The supersingular isogeny problem in time and memory <i>p</i><sup>1/3 + <i>o</i>(1)</sup></a></p>
+                    <p>Benjamin Wesolowski relates the cost of the supersingular isogeny and endomorphism ring problems to the factorization of degrees of isogenies to Frobenius conjugates. Under a heuristic on how often these degrees have only small prime factors, his algorithm uses \\(p^{1/3+o(1)}\\) time and memory.</p>
+                    <p class="mt-2"><a href="wesolowski-2026.pdf">The supersingular isogeny problem in time and memory \\(p^{1/3+o(1)}\\)</a></p>
                     <strong class="text-xl text-accent">Smoothness of the Minimum Degree (2026, Preprint)</strong>
-                    <p>Yi Ouyang, Wei Wei and Zheng Xu proved Wesolowski’s smoothness conjecture, yielding an unconditional classical <i>p</i><sup>1/3 + <i>o</i>(1)</sup> attack on the supersingular endomorphism ring problem. The smoothness distribution of the least isogeny degree between a supersingular elliptic curve and its Frobenius conjugate agrees with that of a random integer of comparable size up to factors polynomial in log <i>p</i>.</p>
+                    <p>Yi Ouyang, Wei Wei and Zheng Xu proved Wesolowski’s smoothness conjecture, yielding an unconditional classical \\(p^{1/3+o(1)}\\) attack on the supersingular endomorphism ring problem. The smoothness distribution of the least isogeny degree between a supersingular elliptic curve and its Frobenius conjugate agrees with that of a random integer of comparable size up to factors polynomial in \\(\\log p\\).</p>
                     <p class="mt-2"><a href="ouyang-wei-xu-2026.pdf">Smoothness of Shortest Isogenies to Frobenius Conjugates</a></p>
                     <strong class="text-xl text-accent">Delgado’s Unconditional Classical Algorithm (2026, Preprint)</strong>
-                    <p>José Luis Delgado gives an independent Las Vegas algorithm. By choosing smooth isogeny degrees in advance, he obtains an unconditional <i>p</i><sup>1/3 + <i>o</i>(1)</sup> bound on expected time and memory for the supersingular endomorphism ring and isogeny problems.</p>
-                    <p class="mt-2"><a href="delgado-2026.pdf">The Supersingular Isogeny Problem in Time and Memory <i>p</i><sup>1/3 + <i>o</i>(1)</sup>, Unconditionally</a></p>`,
+                    <p>José Luis Delgado gives an independent Las Vegas algorithm. By choosing smooth isogeny degrees in advance, he obtains an unconditional \\(p^{1/3+o(1)}\\) bound on expected time and memory for the supersingular endomorphism ring and isogeny problems.</p>
+                    <p class="mt-2"><a href="delgado-2026.pdf">The Supersingular Isogeny Problem in Time and Memory \\(p^{1/3+o(1)}\\), Unconditionally</a></p>`,
                 'endomorphism-quantum-item': `<strong class="text-xl text-accent">Quantum Attack</strong>
-                    <p>The 2025 SQIsign specification gives Õ(<i>p</i><sup>1/4</sup>) as a quantum time bound for the generic problem, using the connection between computing supersingular isogenies and computing endomorphism rings. This estimate uses a quantum model of computation, whereas the preceding bounds concern classical algorithms.</p>`,
+                    <p>The 2025 SQIsign specification gives \\(\\tilde{O}(p^{1/4})\\) as a quantum time bound for the generic problem, using the connection between computing supersingular isogenies and computing endomorphism rings. This estimate uses a quantum model of computation, whereas the preceding bounds concern classical algorithms.</p>`,
                 'equivalence-title': 'Equivalence of Hard Problems',
                 'equivalence-klpt-item': `
                     <strong class="text-xl text-accent">KLPT Algorithm (2014, ANTS)</strong>
@@ -618,7 +619,7 @@
                 `,
                 'kgraph-structure-item': `
                     <strong class="text-xl text-accent">Structure of Supersingular Elliptic Curves in Isogeny Graphs（2025, ePrint）</strong>
-                    <p>Sebastiano Boscardin and Sebastian A. Spindler have shown that when p is much larger than \\(\\ell\\), in the \\(\\ell\\)-isogeny graph, there will be no triple edges for the cases \\(j\\ne 0, 1728\\), and there will be at most one case where double edges occur.</p>
+                    <p>Sebastiano Boscardin and Sebastian A. Spindler have shown that when \\(p\\) is much larger than \\(\\ell\\), in the \\(\\ell\\)-isogeny graph, there will be no triple edges for the cases \\(j\\ne 0, 1728\\), and there will be at most one case where double edges occur.</p>
                     <p class="mt-2">
                         <a href="kgraph.pdf" class="text-primary hover:underline inline-flex items-center">
                             <i class="fa fa-file-pdf-o mr-2"></i>

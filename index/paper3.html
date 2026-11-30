@@ -9,7 +9,7 @@
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <title>SIDH</title>
 
-    <link rel="stylesheet" href="css/academic.css?v=watermark-3d8e6c5">
+    <link rel="stylesheet" href="css/academic.css?v=topics-20261130">
 </head>
 
 <body class="bg-light font-sans text-dark">
@@ -32,6 +32,7 @@
 
     
     <main class="topic-body">
+        <h2 class="intro-heading">SIDH</h2>
         <!-- 概述部分 -->
         <section class="mb-12 bg-white rounded-xl shadow-lg p-8 card-hover">
             <p class="text-gray-700 leading-relaxed text-balance transition-lang" data-lang="intro-content">
@@ -125,11 +126,6 @@
                         </a>
                     </p>
                 </li> 
-                <li class="mb-2 transition-lang" data-lang="isogeny-attack8-item">
-
-                    At this point, SIDH, which was a fourth-round candidate in NIST's post-quantum cryptography standardization process, has been completely broken.
-
-                </li> 
             </ol> 
         </section>  
         
@@ -190,10 +186,6 @@
       </a>
     </p>
      </li> 
-     <li class="mb-2 transition-lang" data-lang="endomorphism-quantum-item">
-                    <strong class="text-xl text-accent"></strong>
-                    <p>These modified schemes require very large parameters to resist attacks on SIDH, making them impractical.</p>
-                </li>
             </ol> 
         </section>
         
@@ -216,6 +208,11 @@
                     <p class="mt-2"><a href="poke-weak-keys.pdf">On Weak Keys of POKÉ</a></p>
                 </li>
             </ol>
+        </section>
+        <section>
+            <h2 data-lang="summary-title">Summary</h2>
+            <p data-lang="isogeny-attack8-item">At this point, SIDH, which was a fourth-round candidate in NIST's post-quantum cryptography standardization process, has been completely broken.</p>
+            <p data-lang="endomorphism-quantum-item">These modified schemes require very large parameters to resist attacks on SIDH, making them impractical.</p>
         </section>
     </main>
     
@@ -331,10 +328,8 @@
                         </a>
                     </p>
                 `,
-                'isogeny-attack8-item': `
-                <strong class="text-xl text-accent">总结</strong>
-                <p> 至此,入选NIST第四轮备选的SIDH彻底被攻破.</p> 
-                `,
+                'summary-title': '总结',
+                'isogeny-attack8-item': `至此,入选NIST第四轮备选的SIDH彻底被攻破.`,
                 'endomorphism-title': 'SIDH的修改方案',
                 'endomorphism-attack1-item': `
                     <strong class="text-xl text-accent">M-SIDH的提出（2023 年，欧密）</strong>
@@ -390,10 +385,7 @@
 
   
 
-                'endomorphism-quantum-item': `
-                <strong class="text-xl text-accent">总结</strong>
-                <p>这些方案为了抵抗SIDH的攻击, 保证安全性, 需要参数很大,并不实用.</p>
-                `,
+                'endomorphism-quantum-item': `这些方案为了抵抗SIDH的攻击, 保证安全性, 需要参数很大,并不实用.`,
 
 
                 'footer-title': 'SIDH (Supersingular Isogeny Diffie-Hellman)',
@@ -497,10 +489,8 @@
     </p>
   `,
 
-  'isogeny-attack8-item': `
-   <strong class="text-xl text-accent">Summary</strong>
-    <p> At this point, SIDH, which was a fourth-round candidate in NIST's post-quantum cryptography standardization process, has been completely broken. </p>
-  `,
+  'summary-title': 'Summary',
+                'isogeny-attack8-item': `At this point, SIDH, which was a fourth-round candidate in NIST's post-quantum cryptography standardization process, has been completely broken.`,
 
                 'endomorphism-title': 'Modified Versions of SIDH',
 
@@ -554,10 +544,7 @@
     </p>
   `,
 
-  'endomorphism-quantum-item': `
-  <strong class="text-xl text-accent">Summary</strong>
-    <p> These modified schemes require very large parameters to resist attacks on SIDH, making them impractical. </p>
-  `,
+  'endomorphism-quantum-item': `These modified schemes require very large parameters to resist attacks on SIDH, making them impractical.`,
 
 
 

@@ -9,7 +9,7 @@
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <title>SQIsign (Short Quaternion Isogeny Signature)</title>
 
-    <link rel="stylesheet" href="css/academic.css?v=watermark-3d8e6c5">
+    <link rel="stylesheet" href="css/academic.css?v=topics-20261130">
 </head>
 
 <body class="bg-light font-sans text-dark">
@@ -32,11 +32,13 @@
 
     
     <main class="topic-body">
+        <h2 class="intro-heading">SQIsign</h2>
         <!-- 概述部分 -->
         <section class="mb-12 bg-white rounded-xl shadow-lg p-8 card-hover">
             <p class="text-gray-700 leading-relaxed text-balance transition-lang" data-lang="intro-content">
         SQIsign is an isogeny-based signature scheme in the third round of the NIST additional digital signature process.
-            </p> 
+            </p>
+            <p><a href="https://en.wikipedia.org/wiki/SQIsign" hreflang="en"><span class="en-label">SQIsign on Wikipedia</span><span class="zh-label">SQIsign 的维基百科条目（英文）</span></a></p>
         </section>
         
         <!-- SQI部分 -->
@@ -69,14 +71,12 @@
                     <strong class="text-xl text-accent">Proof of Security of SQIsign (2025, CRYPTO)</strong>
                     <p>Marius A. Aardal, Andrea Basso, Luca De Feo, Sikhar Patranabis, and Benjamin Wesolowski used the Fiat–Shamir with hints framework to prove the security of the second-round NIST submission of SQIsign in the random oracle model.</p>
                     <p class="mt-2"><a href="proofsqisign.pdf">A Complete Security Proof of SQIsign</a></p>
+                </li>
+                <li class="mb-2 transition-lang" data-lang="sqi-aim">
                     <strong class="text-xl text-accent">Security of SQIsign in the Algebraic Isogeny Model (2026, EUROCRYPT)</strong>
                     <p>Marius A. Aardal, Andrea Basso and Doreen Riepel introduced the Algebraic Isogeny Model (AIM). Within this model, they proved soundness of the SQIsign identification protocol and derived existential unforgeability under chosen-message attacks for SQIsign in the quantum random oracle model.</p>
                     <p class="mt-2"><a href="978-3-032-25327-9_21.pdf">The Algebraic Isogeny Model: A General Model with Applications to SQIsign and Key Exchanges</a></p>
                 </li>
-                <li class="mb-2 transition-lang" data-lang="sqi4">
-                    <strong class="text-xl text-accent">Summary</strong>
-                    <p>SQIsign has advanced to the third round of NIST’s evaluation of additional digital signature schemes. Its public key and signature, taken together, are the most compact among the candidates.</p>
-                </li> 
             </ol>
         </section>
           
@@ -220,11 +220,12 @@
                         </a> 
                     </p>
                 </li> 
-                 <li class="mb-2 transition-lang" data-lang="sqie4">
-                    <strong class="text-xl text-accent">Summary</strong>
-                    <p>Through these optimizations and variants, the efficiency of the SQIsign family has been significantly improved, making it competitive in post-quantum signatures.</p>
-                </li> 
             </ol>
+        </section>
+        <section id="summary">
+            <h2 data-lang="summary-title">Summary</h2>
+            <p data-lang="sqi4">SQIsign has advanced to the third round of NIST’s evaluation of additional digital signature schemes. Its public key and signature, taken together, are the most compact among the candidates.</p>
+            <p data-lang="sqie4">Through these optimizations and variants, the efficiency of the SQIsign family has been significantly improved, making it competitive in post-quantum signatures.</p>
         </section>
     </main>
     
@@ -291,15 +292,15 @@
         A Complete Security Proof of SQIsign
       </a>
     </p>
+  `,
+  'sqi-aim': `
     <strong class="text-xl text-accent">代数同源模型下的 SQIsign 安全性（2026 年，欧密）</strong>
     <p>Marius A. Aardal、Andrea Basso 和 Doreen Riepel 提出了代数同源模型（AIM）。在该模型下，作者证明了 SQIsign 身份识别协议的可靠性，并由此得到 SQIsign 在量子随机预言机模型下抵抗选择消息攻击的不可伪造性。</p>
     <p class="mt-2"><a href="978-3-032-25327-9_21.pdf">The Algebraic Isogeny Model: A General Model with Applications to SQIsign and Key Exchanges</a></p>
   `,
 
-  'sqi4': `
-    <strong class="text-xl text-accent">总结</strong>
-    <p>SQIsign 已进入 NIST 补充数字签名遴选第三轮。在所有候选方案中，SQIsign 的公钥与签名的合计尺寸最为紧凑。</p>
-  `,
+  'summary-title': '总结',
+  'sqi4': `SQIsign 已进入 NIST 补充数字签名遴选第三轮。在所有候选方案中，SQIsign 的公钥与签名的合计尺寸最为紧凑。`,
    'sqihd-title':'SQIsign的优化',
   'sqihd1': `
     <strong class="text-xl text-accent">快速 SQIsign（2023 年，欧密）</strong>
@@ -425,10 +426,7 @@
     </p>
   `,
 
-  'sqie4': `
-    <strong class="text-xl text-accent">总结</strong>
-    <p>通过这些优化和变种，SQIsign 系列的效率得到了显著提升，使其在后量子签名领域更具竞争力。</p>
-  `,
+  'sqie4': `通过这些优化和变种，SQIsign 系列的效率得到了显著提升，使其在后量子签名领域更具竞争力。`,
 
 
 
@@ -476,15 +474,15 @@
         A Complete Security Proof of SQIsign
       </a>
     </p>
+  `,
+  'sqi-aim': `
     <strong class="text-xl text-accent">Security of SQIsign in the Algebraic Isogeny Model (2026, EUROCRYPT)</strong>
     <p>Marius A. Aardal, Andrea Basso and Doreen Riepel introduced the Algebraic Isogeny Model (AIM). Within this model, they proved soundness of the SQIsign identification protocol and derived existential unforgeability under chosen-message attacks for SQIsign in the quantum random oracle model.</p>
     <p class="mt-2"><a href="978-3-032-25327-9_21.pdf">The Algebraic Isogeny Model: A General Model with Applications to SQIsign and Key Exchanges</a></p>
   `,
 
-  'sqi4': `
-    <strong class="text-xl text-accent">Summary</strong>
-    <p>SQIsign has advanced to the third round of NIST’s evaluation of additional digital signature schemes. Its public key and signature, taken together, are the most compact among the candidates.</p>
-  `,
+  'summary-title': 'Summary',
+  'sqi4': `SQIsign has advanced to the third round of NIST’s evaluation of additional digital signature schemes. Its public key and signature, taken together, are the most compact among the candidates.`,
    
    'sqihd-title':'Optimizations of SQIsign',
   'sqihd1': `
@@ -613,10 +611,7 @@
     </p>
   `,
 
-  'sqie4': `
-    <strong class="text-xl text-accent">Summary</strong>
-    <p>Through these optimizations and variants, the efficiency of the SQIsign family has been significantly improved, making it competitive in post-quantum signatures.</p>
-  `,
+  'sqie4': `Through these optimizations and variants, the efficiency of the SQIsign family has been significantly improved, making it competitive in post-quantum signatures.`,
 
 
 
